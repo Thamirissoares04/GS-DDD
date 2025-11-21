@@ -1,0 +1,6 @@
+@echo off
+echo Build...
+mvn clean install -DskipTests
+echo Run...
+mvn spring-boot:run
+pause
